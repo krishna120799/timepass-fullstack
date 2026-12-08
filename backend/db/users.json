@@ -1,0 +1,20 @@
+[
+  {
+    "id": "5d6b4d1c-4493-4520-932f-2b377f819c3f",
+    "username": "krishna",
+    "age": "27",
+    "email": "krishna@gmail.com",
+    "password": "$2b$10$Cax6WhQxZCDQ7kedrgSxJu3usPWsUzUtHb5TyKCF/w8u..mRPPoeW",
+    "gender": "male",
+    "profile_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3EybxnNCWYMmPuvWlhI_9OKtuWm5JU-gKsxazTjEq5A&s=10"
+  },
+  {
+    "id": "60a8a062-be19-412c-b46b-17c735d5d0b8",
+    "username": "sabya",
+    "age": "24",
+    "email": "sabya@gmail.com",
+    "password": "$2b$10$dMqNxJua.u5hEmt7BIA9v.7lfdcFFhMzCwqX.eEidiQw7RxCdSAei",
+    "gender": "male",
+    "profile_url": "https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png"
+  }
+]
