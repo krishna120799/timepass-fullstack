@@ -12,7 +12,7 @@ const DashBoardHome = () => {
     const token = JSON.parse(localStorage.getItem("JWT_TOKEN"));
     const [posts, setPosts] = useState([]);
     const fetchAllPost = async () => {
-        const { data } = await axios.get("http://localhost:8090/posts/allpost", {
+        const { data } = await axios.get("https://timepass-fullstack-8qxu.vercel.app/posts/allpost", {
             headers: { Authorization: `Bearer ${token}` },
         });
         setPosts(data.userPost.reverse());
@@ -21,7 +21,7 @@ const DashBoardHome = () => {
     const handleEditPost = async (post, updatedPost) => {
         try {
             const { data } = await axios.put(
-                `http://localhost:8090/posts/updatepost/${post.id}`,
+                `https://timepass-fullstack-8qxu.vercel.app/posts/updatepost/${post.id}`,
                 updatedPost,
                 { headers: { Authorization: `Bearer ${token}` } }
             );
@@ -46,7 +46,7 @@ const DashBoardHome = () => {
 
         try {
             const { data } = await axios.delete(
-                `http://localhost:8090/posts/deletepost/${post.id}`,
+                `https://timepass-fullstack-8qxu.vercel.app/posts/deletepost/${post.id}`,
                 { headers: { Authorization: `Bearer ${token}` } }
             );
             // setPosts((currentPosts) =>

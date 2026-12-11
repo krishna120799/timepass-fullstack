@@ -41,7 +41,7 @@ const CreatePost = () => {
         console.log("Post Data:", postData);
 
         try {
-            const { data } = await axios.post("http://localhost:8090/posts/createpost", postData, { headers: { Authorization: `Bearer ${token}` } })
+            const { data } = await axios.post("https://timepass-fullstack-8qxu.vercel.app/posts/createpost", postData, { headers: { Authorization: `Bearer ${token}` } })
             toast.success(data.message, { position: "top-center" })
             navigate("/dashboard")
         } catch (error) {

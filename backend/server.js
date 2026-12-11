@@ -8,7 +8,7 @@ const app=express()
 app.use(express.json())
 
 app.use(cors(
-    {origin:"*"}
+    {origin:"https://timepass-fullstack-8qxu.vercel.app/"}
 ))
 
 app.get("/health",(req,res)=>{

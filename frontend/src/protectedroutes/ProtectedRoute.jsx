@@ -17,7 +17,7 @@ const ProtectedRoute = ({ children }) => {
 
     const verifyToken = async () => {
       try {
-        const { data } = await axios.get(`http://localhost:8090/v1/verify`, {
+        const { data } = await axios.get(`https://timepass-fullstack-8qxu.vercel.app/v1/verify`, {
           headers: {
             Authorization: `Bearer ${token}`,
           },

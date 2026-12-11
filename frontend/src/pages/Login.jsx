@@ -20,7 +20,7 @@ const Login = () => {
     const handleForm = async (e) => {
         e.preventDefault()
         try {
-            const { data } = await axios.post("http://localhost:8090/v1/login", formData)
+            const { data } = await axios.post("https://timepass-fullstack-8qxu.vercel.app/v1/login", formData)
 
             localStorage.setItem("JWT_TOKEN", JSON.stringify(data.token))
             toast.success(data.message, { position: "top-center" })
